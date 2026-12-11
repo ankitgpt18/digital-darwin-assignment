@@ -1,0 +1,70 @@
+{
+  "total_rows": 200,
+  "valid_json_share": 1.0,
+  "field_precision": 0.9991,
+  "field_recall": 0.9991,
+  "field_f1": 0.9991,
+  "exact_match": 0.99,
+  "per_field_accuracy": {
+    "doc_type": 1.0,
+    "payment_mode": 0.995,
+    "vendor_name": 0.995,
+    "gstin": 1.0,
+    "invoice_date": 1.0,
+    "total_inr": 1.0
+  },
+  "sample_errors": [
+    {
+      "id": "TS-0023",
+      "input_snippet": "[SCAN PAGE 1 | DPI 300 | ORIENTATION OK] === COMPOSITION BILL OF SUPPLY ===\nDocument Serial: INV/26-4921 | IRN Ref: e04ed7282b33d2ca3550b113 | HSN Code: 84834000\nविक्रेता विवरण / Issuing Party: [STAMP SMUDGED]\nRegistered Works: Plot 83, MID",
+      "gold": {
+        "doc_type": "bill_of_supply",
+        "payment_mode": "neft",
+        "vendor_name": null,
+        "gstin": "03HHWCS1364Q9ZT",
+        "invoice_date": "2026-05-31",
+        "total_inr": 135565.98
+      },
+      "pred": {
+        "doc_type": "bill_of_supply",
+        "payment_mode": "neft",
+        "vendor_name": "[STAMP SMUDGED]",
+        "gstin": "03HHWCS1364Q9ZT",
+        "invoice_date": "2026-05-31",
+        "total_inr": 135565.98
+      },
+      "diffs": {
+        "vendor_name": {
+          "gold": null,
+          "pred": "[STAMP SMUDGED]"
+        }
+      }
+    },
+    {
+      "id": "TS-0064",
+      "input_snippet": "[SCAN PAGE 1 | DPI 300 | ORIENTATION OK] === डेबिट नोट / DEBIT NOTE ===\nDocument Serial: INV/26-5075 | IRN Ref: c36386d350c9729a3855d705 | HSN Code: 84834000\nविक्रेता विवरण / Issuing Party :  [STAMP SMUDGED]\nRegistered Works: Plot 89, MIDC ",
+      "gold": {
+        "doc_type": "debit_note",
+        "payment_mode": "credit",
+        "vendor_name": null,
+        "gstin": null,
+        "invoice_date": "2026-04-05",
+        "total_inr": 926876.3
+      },
+      "pred": {
+        "doc_type": "debit_note",
+        "payment_mode": null,
+        "vendor_name": null,
+        "gstin": null,
+        "invoice_date": "2026-04-05",
+        "total_inr": 926876.3
+      },
+      "diffs": {
+        "payment_mode": {
+          "gold": "credit",
+          "pred": null
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,366 @@
+{
+  "total_rows": 200,
+  "valid_json_share": 1.0,
+  "field_precision": 0.5526,
+  "field_recall": 0.5757,
+  "field_f1": 0.5639,
+  "exact_match": 0.025,
+  "per_field_accuracy": {
+    "doc_type": 0.435,
+    "payment_mode": 0.27,
+    "vendor_name": 0.82,
+    "gstin": 0.785,
+    "invoice_date": 0.2,
+    "total_inr": 0.81
+  },
+  "sample_errors": [
+    {
+      "id": "TS-0001",
+      "input_snippet": "[SCAN PAGE 1 | DPI 300 | ORIENTATION OK] === DEBIT NOTE ===\nDocument Serial: INV/26-5809 | IRN Ref: cbd2015ea3e0d26857ddeae7 | HSN Code: 84821090\nविक्रेता विवरण / Issuing Party: Coimbatore CNC Components LLP\nRegistered Works: Plot 45, MIDC ",
+      "gold": {
+        "doc_type": "debit_note",
+        "payment_mode": "rtgs",
+        "vendor_name": "Coimbatore CNC Components LLP",
+        "gstin": "23JEMHW4058F3ZF",
+        "invoice_date": "2026-01-30",
+        "total_inr": 41296.13
+      },
+      "pred": {
+        "doc_type": "debit_note",
+        "payment_mode": "rtgs",
+        "vendor_name": "Vridhi Components Pvt Ltd",
+        "gstin": "27AABCV4821M1Z5",
+        "invoice_date": "30/01/2026",
+        "total_inr": 41296.13
+      },
+      "diffs": {
+        "vendor_name": {
+          "gold": "Coimbatore CNC Components LLP",
+          "pred": "Vridhi Components Pvt Ltd"
+        },
+        "gstin": {
+          "gold": "23JEMHW4058F3ZF",
+          "pred": "27AABCV4821M1Z5"
+        },
+        "invoice_date": {
+          "gold": "2026-01-30",
+          "pred": "30/01/2026"
+        }
+      }
+    },
+    {
+      "id": "TS-0003",
+      "input_snippet": "[SCAN PAGE 1 | DPI 300 | ORIENTATION OK] === प्रोफार्मा बीजक / PROFORMA INVOICE ===\nDocument Serial :  INV/25-7026 | IRN Ref :  514fd3370238c23f7996d017 | HSN Code :  84834000\nविक्रेता विवरण / Issuing Party: Faridabad Clutch Assemblies\nRegi",
+      "gold": {
+        "doc_type": "proforma_invoice",
+        "payment_mode": "rtgs",
+        "vendor_name": "Faridabad Clutch Assemblies",
+        "gstin": "24UMKHL9245K4ZF",
+        "invoice_date": "2025-09-21",
+        "total_inr": 274884.89
+      },
+      "pred": {
+        "doc_type": "tax_invoice",
+        "payment_mode": "neft",
+        "vendor_name": "Faridabad Clutch Assemblies",
+        "gstin": "24UMKHL9245K4ZF",
+        "invoice_date": "21-Sep-2025",
+        "total_inr": 274884.89
+      },
+      "diffs": {
+        "doc_type": {
+          "gold": "proforma_invoice",
+          "pred": "tax_invoice"
+        },
+        "payment_mode": {
+          "gold": "rtgs",
+          "pred": "neft"
+        },
+        "invoice_date": {
+          "gold": "2025-09-21",
+          "pred": "21-Sep-2025"
+        }
+      }
+    },
+    {
+      "id": "TS-0004",
+      "input_snippet": "[SCAN PAGE 1 | DPI 300 | ORIENTATION OK] === COMPOSITION BILL OF SUPPLY ===\nDocument Serial :  INV/26-4826 | IRN Ref :  a5a65d6c4ad546a081e74ae3 | HSN Code :  73181500\nविक्रेता विवरण / Issuing Party: Aurangabad Fastener Tech\nRegistered Work",
+      "gold": {
+        "doc_type": "bill_of_supply",
+        "payment_mode": "cheque",
+        "vendor_name": "Aurangabad Fastener Tech",
+        "gstin": "33NWUCK4864R8ZN",
+        "invoice_date": "2026-03-31",
+        "total_inr": 510180.55
+      },
+      "pred": {
+        "doc_type": "tax_invoice",
+        "payment_mode": "neft",
+        "vendor_name": "Aurangabad Fastener Tech",
+        "gstin": "33NWUCK4864R8ZN",
+        "invoice_date": "2026-03-31",
+        "total_inr": 51018055.0
+      },
+      "diffs": {
+        "doc_type": {
+          "gold": "bill_of_supply",
+          "pred": "tax_invoice"
+        },
+        "payment_mode": {
+          "gold": "cheque",
+          "pred": "neft"
+        },
+        "total_inr": {
+          "gold": 510180.55,
+          "pred": 51018055.0
+        }
+      }
+    },
+    {
+      "id": "TS-0005",
+      "input_snippet": "[SCAN PAGE 1 | DPI 300 | ORIENTATION OK] === CREDIT NOTE ===\nDocument Serial :  INV/25-5839 | IRN Ref :  0c9fce9af4cefff0bbd20ec5 | HSN Code :  73181500\nविक्रेता विवरण / Issuing Party: Rourkela Forge & Alloys\nRegistered Works: Plot 23, MIDC",
+      "gold": {
+        "doc_type": "credit_note",
+        "payment_mode": "cheque",
+        "vendor_name": "Rourkela Forge & Alloys",
+        "gstin": "33RNGHX8054G3ZM",
+        "invoice_date": "2025-07-01",
+        "total_inr": 49352.94
+      },
+      "pred": {
+        "doc_type": "credit_note",
+        "payment_mode": "cheque",
+        "vendor_name": "Vridhi Components Pvt Ltd",
+        "gstin": "27AABCV4821M1Z5",
+        "invoice_date": "01/07/2025",
+        "total_inr": 49352.94
+      },
+      "diffs": {
+        "vendor_name": {
+          "gold": "Rourkela Forge & Alloys",
+          "pred": "Vridhi Components Pvt Ltd"
+        },
+        "gstin": {
+          "gold": "33RNGHX8054G3ZM",
+          "pred": "27AABCV4821M1Z5"
+        },
+        "invoice_date": {
+          "gold": "2025-07-01",
+          "pred": "01/07/2025"
+        }
+      }
+    },
+    {
+      "id": "TS-0006",
+      "input_snippet": "[SCAN PAGE 1 | DPI 300 | ORIENTATION OK] === COMPOSITION BILL OF SUPPLY ===\nDocument Serial: INV/26-5396 | IRN Ref: 2d213b371a059051d1d3e3de | HSN Code: 73181500\nविक्रेता विवरण / Issuing Party: Rourkela Forge & Alloys\nRegistered Works: Plot",
+      "gold": {
+        "doc_type": "bill_of_supply",
+        "payment_mode": "cheque",
+        "vendor_name": "Rourkela Forge & Alloys",
+        "gstin": "24RWJPV3326Z5ZR",
+        "invoice_date": "2026-03-01",
+        "total_inr": 101464.44
+      },
+      "pred": {
+        "doc_type": "tax_invoice",
+        "payment_mode": "neft",
+        "vendor_name": "Vridhi Components Pvt Ltd",
+        "gstin": "27AABCV4821M1Z5",
+        "invoice_date": "01-03-2026",
+        "total_inr": 101464.44
+      },
+      "diffs": {
+        "doc_type": {
+          "gold": "bill_of_supply",
+          "pred": "tax_invoice"
+        },
+        "payment_mode": {
+          "gold": "cheque",
+          "pred": "neft"
+        },
+        "vendor_name": {
+          "gold": "Rourkela Forge & Alloys",
+          "pred": "Vridhi Components Pvt Ltd"
+        },
+        "gstin": {
+          "gold": "24RWJPV3326Z5ZR",
+          "pred": "27AABCV4821M1Z5"
+        },
+        "invoice_date": {
+          "gold": "2026-03-01",
+          "pred": "01-03-2026"
+        }
+      }
+    },
+    {
+      "id": "TS-0007",
+      "input_snippet": "[SCAN PAGE 1 | DPI 300 | ORIENTATION OK] === DEBIT NOTE ===\nDocument Serial :  INV/26-1633 | IRN Ref :  f8a835a1bb8b42daaf1d0160 | HSN Code :  73181500\nविक्रेता विवरण / Issuing Party: Navsari Precision Bearings Pvt Ltd\nRegistered Works: Plo",
+      "gold": {
+        "doc_type": "debit_note",
+        "payment_mode": null,
+        "vendor_name": "Navsari Precision Bearings Pvt Ltd",
+        "gstin": "24UBYHJ6309C3ZH",
+        "invoice_date": "2026-01-11",
+        "total_inr": 13571.29
+      },
+      "pred": {
+        "doc_type": "debit_note",
+        "payment_mode": "neft",
+        "vendor_name": "Navsari Precision Bearings Pvt Ltd",
+        "gstin": "24UBYHJ6309C3ZH",
+        "invoice_date": "11-Jan-2026",
+        "total_inr": 13571.29
+      },
+      "diffs": {
+        "payment_mode": {
+          "gold": null,
+          "pred": "neft"
+        },
+        "invoice_date": {
+          "gold": "2026-01-11",
+          "pred": "11-Jan-2026"
+        }
+      }
+    },
+    {
+      "id": "TS-0008",
+      "input_snippet": "[SCAN PAGE 1 | DPI 300 | ORIENTATION OK] === कर बीजक / TAX INVOICE ===\nDocument Serial: INV/25-4246 | IRN Ref: 6ee0f8890d2ed0babeed4354 | HSN Code: 40169390\nविक्रेता विवरण / Issuing Party: Faridabad Clutch Assemblies\nRegistered Works :  Plo",
+      "gold": {
+        "doc_type": "tax_invoice",
+        "payment_mode": "rtgs",
+        "vendor_name": "Faridabad Clutch Assemblies",
+        "gstin": null,
+        "invoice_date": "2025-07-12",
+        "total_inr": 158256.67
+      },
+      "pred": {
+        "doc_type": "tax_invoice",
+        "payment_mode": "neft",
+        "vendor_name": "Faridabad Clutch Assemblies",
+        "gstin": "27AABCV4821M1Z5",
+        "invoice_date": "12-07-2025",
+        "total_inr": 158256.67
+      },
+      "diffs": {
+        "payment_mode": {
+          "gold": "rtgs",
+          "pred": "neft"
+        },
+        "gstin": {
+          "gold": null,
+          "pred": "27AABCV4821M1Z5"
+        },
+        "invoice_date": {
+          "gold": "2025-07-12",
+          "pred": "12-07-2025"
+        }
+      }
+    },
+    {
+      "id": "TS-0009",
+      "input_snippet": "[SCAN PAGE 1 | DPI 300 | ORIENTATION OK] === डेबिट नोट / DEBIT NOTE ===\nDocument Serial: INV/26-7015 | IRN Ref: 4a1b689731a7d043dbfe72c3 | HSN Code: 73181500\nविक्रेता विवरण / Issuing Party: Nashik Auto Stampings Co\nRegistered Works :  Plot ",
+      "gold": {
+        "doc_type": "debit_note",
+        "payment_mode": "cheque",
+        "vendor_name": "Nashik Auto Stampings Co",
+        "gstin": "24AXHCR3326H6Z3",
+        "invoice_date": "2026-11-22",
+        "total_inr": 242536.52
+      },
+      "pred": {
+        "doc_type": "tax_invoice",
+        "payment_mode": "neft",
+        "vendor_name": "Nashik Auto Stampings Co",
+        "gstin": "24AXHCR3326H6Z3",
+        "invoice_date": "22-11-2026",
+        "total_inr": 242536.52
+      },
+      "diffs": {
+        "doc_type": {
+          "gold": "debit_note",
+          "pred": "tax_invoice"
+        },
+        "payment_mode": {
+          "gold": "cheque",
+          "pred": "neft"
+        },
+        "invoice_date": {
+          "gold": "2026-11-22",
+          "pred": "22-11-2026"
+        }
+      }
+    },
+    {
+      "id": "TS-0010",
+      "input_snippet": "[SCAN PAGE 1 | DPI 300 | ORIENTATION OK] === PRO-FORMA QUOTATION INVOICE ===\nDocument Serial: INV/25-1337 | IRN Ref: ceaed15364b47385b9055710 | HSN Code: 73181500\nविक्रेता विवरण / Issuing Party: Hosur Transmission Gears\nRegistered Works :  ",
+      "gold": {
+        "doc_type": "proforma_invoice",
+        "payment_mode": "upi",
+        "vendor_name": "Hosur Transmission Gears",
+        "gstin": "06FRGHD9291N3ZJ",
+        "invoice_date": "2025-09-08",
+        "total_inr": 43323.26
+      },
+      "pred": {
+        "doc_type": "tax_invoice",
+        "payment_mode": "neft",
+        "vendor_name": "Hosur Transmission Gears",
+        "gstin": "06FRGHD9291N3ZJ",
+        "invoice_date": "08-Sep-2025",
+        "total_inr": 43323.26
+      },
+      "diffs": {
+        "doc_type": {
+          "gold": "proforma_invoice",
+          "pred": "tax_invoice"
+        },
+        "payment_mode": {
+          "gold": "upi",
+          "pred": "neft"
+        },
+        "invoice_date": {
+          "gold": "2025-09-08",
+          "pred": "08-Sep-2025"
+        }
+      }
+    },
+    {
+      "id": "TS-0011",
+      "input_snippet": "[SCAN PAGE 1 | DPI 300 | ORIENTATION OK] === GST DEBIT SUPPLEMENTARY NOTE ===\nDocument Serial: INV/26-6862 | IRN Ref: e6d56932461f757970161f01 | HSN Code: 84834000\nविक्रेता विवरण / Issuing Party: Faridabad Clutch Assemblies\nRegistered Works",
+      "gold": {
+        "doc_type": "debit_note",
+        "payment_mode": "rtgs",
+        "vendor_name": "Faridabad Clutch Assemblies",
+        "gstin": "24YWDFD7447H5ZG",
+        "invoice_date": "2026-10-12",
+        "total_inr": 170013.96
+      },
+      "pred": {
+        "doc_type": "tax_invoice",
+        "payment_mode": "neft",
+        "vendor_name": "Faridabad Clutch Assemblies",
+        "gstin": "24YWDFD7447H5ZG",
+        "invoice_date": "12-Oct-2026",
+        "total_inr": 17001396.0
+      },
+      "diffs": {
+        "doc_type": {
+          "gold": "debit_note",
+          "pred": "tax_invoice"
+        },
+        "payment_mode": {
+          "gold": "rtgs",
+          "pred": "neft"
+        },
+        "invoice_date": {
+          "gold": "2026-10-12",
+          "pred": "12-Oct-2026"
+        },
+        "total_inr": {
+          "gold": 170013.96,
+          "pred": 17001396.0
+        }
+      }
+    }
+  ]
+}
