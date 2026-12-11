@@ -1,0 +1,16 @@
+[OCR-SCAN CONFIDENCE: 0.87 | PAGE 1/1]
+TAX INVOICE - ORIGINAL FOR RECIPIENT
+Supplier: Krishna Die Castings (V025)
+GSTIN: 36HLPCH4425N8Z0  | Supplier State Code: 36
+Bill To: Vridhi Components Pvt Ltd, Pune (State Code: 27)
+Invoice No: VC-2627-0025  | Internal Ref: INV-025  | FY: 2026-27
+PO Number: PO-0025
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+Line  | Item  | Qty  | Unit Price (INR)  | Line Total
+1   |  Helical Pinion Gear 24T   |  50   |  851.81   |  42590.50
+2   |  Crankshaft Oil Seal 42x60x8   |  40   |  180.90   |  7236.00
+3   |  M12 Flange Bolt Grade 10.9   |  80   |  43.71   |  3496.80
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+Taxable Subtotal: INR 53323.30
+IGST (18%): INR 9598.19
+Grand Total: INR 62921.49

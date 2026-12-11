@@ -1,0 +1,15 @@
+*** कर बीजक / TAX INVOICE (SCANNED COPY) ***
+विक्रेता / Supplier: Sutlej Machining Corp (ID: V018)
+जीएसटीआईएन / GSTIN: 03GKNCW3466H1ZC   |   State Code: 03
+क्रेता / Buyer: Vridhi Components Pvt Ltd, Chakan MIDC, Pune - State Code: 27
+बीजक संख्या / Invoice No: VC-2526-0018   |   Invoice ID: INV-051   |   वित्तीय वर्ष / FY: 2026-27
+खरीद आदेश / PO Ref: PO-0018
+------------------------------------------------------------
+Line | Item Description / विवरण | मात्रा Qty | दर Rate (INR) | Amount
+1 | Flywheel Ring Gear 112T | 20 | 1534.84 | 30696.80
+2 | Clutch Friction Plate 215mm | 50 | 1282.37 | 64118.50
+3 | Exhaust Manifold Gasket | 100 | 126.36 | 12636.00
+------------------------------------------------------------
+कर योग्य राशि / Taxable Subtotal: INR 107451.30
+आईजीएसटी / IGST @ 18% : Rs. 19341.23
+कुल देय राशि / Grand Total: INR 126792.53

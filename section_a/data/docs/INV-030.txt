@@ -1,0 +1,15 @@
+*** कर बीजक / TAX INVOICE (SCANNED COPY) ***
+विक्रेता / Supplier: Mahanadi Heat Treatment (ID: V030)
+जीएसटीआईएन / GSTIN: 21UXACJ5110V4ZJ   |   State Code: 21
+क्रेता / Buyer: Vridhi Components Pvt Ltd, Chakan MIDC, Pune - State Code: 27
+बीजक संख्या / Invoice No: VC-2627-0030   |   Invoice ID: INV-030   |   वित्तीय वर्ष / FY: 2026-27
+खरीद आदेश / PO Ref: PO-0030
+------------------------------------------------------------
+Line | Item Description / विवरण | मात्रा Qty | दर Rate (INR) | Amount
+1 | Timing Chain Tensioner Arm | 20 | 448.33 | 8966.60
+2 | Exhaust Manifold Gasket | 40 | 120.83 | 4833.20
+3 | M12 Flange Bolt Grade 10.9 | 80 | 44.92 | 3593.60
+------------------------------------------------------------
+कर योग्य राशि / Taxable Subtotal: INR 17393.40
+आईजीएसटी / IGST @ 18% : Rs. 3130.81
+कुल देय राशि / Grand Total: INR 20524.21

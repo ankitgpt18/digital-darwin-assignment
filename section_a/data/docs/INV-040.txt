@@ -1,0 +1,16 @@
+[OCR-SCAN CONFIDENCE: 0.87 | PAGE 1/1]
+*** कर बीजक / TAX INVOICE (SCANNED COPY) ***
+विक्रेता / Supplier: Ambala Auto Gauges (ID: V040)
+जीएसटीआईएन / GSTIN: 06SVYCL6480K5ZT    |   State Code: 06
+क्रेता / Buyer: Vridhi Components Pvt Ltd, Chakan MIDC, Pune - State Code: 27
+बीजक संख्या / Invoice No: VC-2627-0040    |   Invoice ID: INV-040    |   वित्तीय वर्ष / FY: 2026-27
+खरीद आदेश / PO Ref: PO-0040
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+Line  | Item Description / विवरण  | मात्रा Qty  | दर Rate (INR)  | Amount
+1   |  Exhaust Manifold Gasket   |  100   |  131.05   |  13105.00
+2   |  Suspension Lower Control Bush   |  150   |  265.77   |  39865.50
+3   |  Deep Groove Ball Bearing 6205   |  150   |  319.83   |  47974.50
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+कर योग्य राशि / Taxable Subtotal: INR 100945.00
+आईजीएसटी / IGST @ 18% : Rs. 18170.10
+कुल देय राशि / Grand Total: INR 119115.10

@@ -1,0 +1,15 @@
+*** कर बीजक / TAX INVOICE (SCANNED COPY) ***
+विक्रेता / Supplier: Gomti Auto Polymers (ID: V024)
+जीएसटीआईएन / GSTIN: 09ADGCC4288B7ZC   |   State Code: 09
+क्रेता / Buyer: Vridhi Components Pvt Ltd, Chakan MIDC, Pune - State Code: 27
+बीजक संख्या / Invoice No: VC-2627-0024   |   Invoice ID: INV-024   |   वित्तीय वर्ष / FY: 2026-27
+खरीद आदेश / PO Ref: PO-0024
+------------------------------------------------------------
+Line | Item Description / विवरण | मात्रा Qty | दर Rate (INR) | Amount
+1 | Front Disc Brake Pad Set | 100 | 739.49 | 73949.00
+2 | M12 Flange Bolt Grade 10.9 | 40 | 42.78 | 1711.20
+3 | Valve Tappet Guide Bush | 150 | 96.25 | 14437.50
+------------------------------------------------------------
+कर योग्य राशि / Taxable Subtotal: INR 90097.70
+आईजीएसटी / IGST @ 18% : Rs. 16217.59
+कुल देय राशि / Grand Total: INR 106315.29

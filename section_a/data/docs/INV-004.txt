@@ -1,0 +1,15 @@
+TAX INVOICE - ORIGINAL FOR RECIPIENT
+Supplier: Kaveri Bearings India Pvt Ltd (V004)
+GSTIN: 29EHLCY1548X5ZB | Supplier State Code: 29
+Bill To: Vridhi Components Pvt Ltd, Pune (State Code: 27)
+Invoice No: VC-2627-0004 | Internal Ref: INV-004 | FY: 2026-27
+PO Number: PO-0004
+------------------------------------------------------------
+Line | Item | Qty | Unit Price (INR) | Line Total
+1 | Flywheel Ring Gear 112T | 40 | 1509.32 | 60372.80
+2 | Hydraulic Master Cylinder Kit | 50 | 660.01 | 33000.50
+3 | M12 Flange Bolt Grade 10.9 | 40 | 47.06 | 1882.40
+------------------------------------------------------------
+Taxable Subtotal: INR 95255.70
+IGST (18%): INR 17146.03
+Grand Total: INR 112401.73

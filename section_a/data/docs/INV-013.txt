@@ -1,0 +1,16 @@
+[OCR-SCAN CONFIDENCE: 0.87 | PAGE 1/1]
+*** कर बीजक / TAX INVOICE (SCANNED COPY) ***
+विक्रेता / Supplier: Vindhya Clutch & Friction (ID: V012)
+जीएसटीआईएन / GSTIN: 23NRUCQ2644P4ZA    |   State Code: 23
+क्रेता / Buyer: Vridhi Components Pvt Ltd, Chakan MIDC, Pune - State Code: 27
+बीजक संख्या / Invoice No: VC-2627-0013    |   Invoice ID: INV-013    |   वित्तीय वर्ष / FY: 2026-27
+खरीद आदेश / PO Ref: PO-0012
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+Line  | Item Description / विवरण  | मात्रा Qty  | दर Rate (INR)  | Amount
+1   |  Front Disc Brake Pad Set   |  80   |  752.07   |  60165.60
+2   |  Helical Pinion Gear 24T   |  150   |  974.97   |  146245.50
+3   |  Timing Chain Tensioner Arm   |  50   |  414.50   |  20725.00
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+कर योग्य राशि / Taxable Subtotal: INR 227136.10
+आईजीएसटी / IGST @ 18% : Rs. 40884.50
+कुल देय राशि / Grand Total: INR 268020.60

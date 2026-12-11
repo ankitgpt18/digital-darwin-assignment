@@ -1,0 +1,15 @@
+TAX INVOICE - ORIGINAL FOR RECIPIENT
+Supplier: Mandovi Marine & Auto (V027)
+GSTIN: 00AABCM4567K1Z9 | Supplier State Code: 30
+Bill To: Vridhi Components Pvt Ltd, Pune (State Code: 27)
+Invoice No: VC-2627-0027 | Internal Ref: INV-027 | FY: 2026-27
+PO Number: PO-0027
+------------------------------------------------------------
+Line | Item | Qty | Unit Price (INR) | Line Total
+1 | Timing Chain Tensioner Arm | 80 | 426.18 | 34094.40
+2 | Piston Compression Ring Kit | 150 | 515.93 | 77389.50
+3 | Front Disc Brake Pad Set | 150 | 796.80 | 119520.00
+------------------------------------------------------------
+Taxable Subtotal: INR 231003.90
+IGST (18%): INR 41580.70
+Grand Total: INR 272584.60

@@ -1,0 +1,15 @@
+TAX INVOICE - ORIGINAL FOR RECIPIENT
+Supplier: Malwa Drivetrain Solutions (V021)
+GSTIN: 23DGKCM3877S4Z2 | Supplier State Code: 23
+Bill To: Vridhi Components Pvt Ltd, Pune (State Code: 27)
+Invoice No: VC-2627-0021 | Internal Ref: INV-021 | FY: 2026-27
+PO Number: PO-0021
+------------------------------------------------------------
+Line | Item | Qty | Unit Price (INR) | Line Total
+1 | Rear Axle Hub Spindle | 100 | 1663.07 | 166307.00
+2 | Hydraulic Master Cylinder Kit | 40 | 685.78 | 27431.20
+3 | Crankshaft Oil Seal 42x60x8 | 100 | 178.80 | 17880.00
+------------------------------------------------------------
+Taxable Subtotal: INR 211618.20
+IGST (18%): INR 38091.28
+Grand Total: INR 249709.48

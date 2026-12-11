@@ -1,0 +1,17 @@
+[OCR-SCAN CONFIDENCE: 0.87 | PAGE 1/1]
+TAX INVOICE - ORIGINAL FOR RECIPIENT
+Supplier: Godavari Stamping Works (V009)
+GSTIN: 27RUXCZ2233E1ZD  | Supplier State Code: 27
+Bill To: Vridhi Components Pvt Ltd, Pune (State Code: 27)
+Invoice No: VC-2627-0009  | Internal Ref: INV-009  | FY: 2026-27
+PO Number: PO-0009
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+Line  | Item  | Qty  | Unit Price (INR)  | Line Total
+1   |  Suspension Lower Control Bush   |  20   |  267.89   |  5357.80
+2   |  Timing Chain Tensioner Arm   |  40   |  431.47   |  17258.80
+3   |  Hydraulic Master Cylinder Kit   |  40   |  652.28   |  26091.20
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+Taxable Subtotal: INR 48707.80
+CGST (9%): INR 4383.70
+SGST (9%): INR 4383.70
+Grand Total: INR 57475.20

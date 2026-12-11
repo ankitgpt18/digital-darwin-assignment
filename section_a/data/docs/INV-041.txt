@@ -1,0 +1,17 @@
+[OCR-SCAN CONFIDENCE: 0.87 | PAGE 1/1]
+TAX INVOICE - ORIGINAL FOR RECIPIENT
+Supplier: Bharat Forge Fasteners Pvt Ltd (V001)
+GSTIN: 27HLPCH1137N2ZA  | Supplier State Code: 27
+Bill To: Vridhi Components Pvt Ltd, Pune (State Code: 27)
+Invoice No: VC-2627-0041  | Internal Ref: INV-041  | FY: 2026-27
+PO Number: PO-0041
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+Line  | Item  | Qty  | Unit Price (INR)  | Line Total
+1   |  Deep Groove Ball Bearing 6205   |  40   |  302.70   |  12108.00
+2   |  Timing Chain Tensioner Arm   |  20   |  440.42   |  8808.40
+3   |  Crankshaft Oil Seal 42x60x8   |  40   |  180.79   |  7231.60
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+Taxable Subtotal: INR 28148.00
+CGST (9%): INR 2533.32
+SGST (9%): INR 2533.32
+Grand Total: INR 33214.64

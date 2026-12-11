@@ -1,0 +1,16 @@
+[OCR-SCAN CONFIDENCE: 0.87 | PAGE 1/1]
+*** कर बीजक / TAX INVOICE (SCANNED COPY) ***
+विक्रेता / Supplier: Kaveri Bearings India Pvt Ltd (ID: V004)
+जीएसटीआईएन / GSTIN: 29EHLCY1548X5ZB    |   State Code: 29
+क्रेता / Buyer: Vridhi Components Pvt Ltd, Chakan MIDC, Pune - State Code: 27
+बीजक संख्या / Invoice No: VC-2627-0044    |   Invoice ID: INV-044    |   वित्तीय वर्ष / FY: 2026-27
+खरीद आदेश / PO Ref: PO-0044
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+Line  | Item Description / विवरण  | मात्रा Qty  | दर Rate (INR)  | Amount
+1   |  Timing Chain Tensioner Arm   |  150   |  427.50   |  64125.00
+2   |  Deep Groove Ball Bearing 6205   |  150   |  307.76   |  46164.00
+3   |  Clutch Friction Plate 215mm   |  20   |  1191.87   |  23837.40
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+कर योग्य राशि / Taxable Subtotal: INR 134126.40
+आईजीएसटी / IGST @ 18% : Rs. 24142.75
+कुल देय राशि / Grand Total: INR 158269.15

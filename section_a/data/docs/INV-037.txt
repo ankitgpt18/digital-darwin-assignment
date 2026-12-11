@@ -1,0 +1,16 @@
+[OCR-SCAN CONFIDENCE: 0.87 | PAGE 1/1]
+TAX INVOICE - ORIGINAL FOR RECIPIENT
+Supplier: Palakkad Precision Bolts (V037)
+GSTIN: 32VYBCV6069A2ZP  | Supplier State Code: 32
+Bill To: Vridhi Components Pvt Ltd, Pune (State Code: 27)
+Invoice No: VC-2627-0037  | Internal Ref: INV-037  | FY: 2026-27
+PO Number: PO-0037
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+Line  | Item  | Qty  | Unit Price (INR)  | Line Total
+1   |  Front Disc Brake Pad Set   |  80   |  731.95   |  58556.00
+2   |  Helical Pinion Gear 24T   |  150   |  872.20   |  130830.00
+3   |  Deep Groove Ball Bearing 6205   |  50   |  323.30   |  16165.00
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+Taxable Subtotal: INR 205551.00
+IGST (18%): INR 36999.18
+Grand Total: INR 242550.18

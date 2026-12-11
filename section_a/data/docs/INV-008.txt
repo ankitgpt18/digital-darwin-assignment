@@ -1,0 +1,16 @@
+[OCR-SCAN CONFIDENCE: 0.87 | PAGE 1/1]
+*** कर बीजक / TAX INVOICE (SCANNED COPY) ***
+विक्रेता / Supplier: Aravalli Shafts & Axles (ID: V008)
+जीएसटीआईएन / GSTIN: 06JMQCU2096T9Z1    |   State Code: 06
+क्रेता / Buyer: Vridhi Components Pvt Ltd, Chakan MIDC, Pune - State Code: 27
+बीजक संख्या / Invoice No: VC-2627-0008    |   Invoice ID: INV-008    |   वित्तीय वर्ष / FY: 2026-27
+खरीद आदेश / PO Ref: PO-0008
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+Line  | Item Description / विवरण  | मात्रा Qty  | दर Rate (INR)  | Amount
+1   |  Piston Compression Ring Kit   |  150   |  566.41   |  84961.50
+2   |  Deep Groove Ball Bearing 6205   |  40   |  305.98   |  12239.20
+3   |  Rear Axle Hub Spindle   |  40   |  1647.57   |  65902.80
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+कर योग्य राशि / Taxable Subtotal: INR 163103.50
+आईजीएसटी / IGST @ 18% : Rs. 29358.63
+कुल देय राशि / Grand Total: INR 192462.13

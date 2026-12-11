@@ -1,0 +1,16 @@
+[OCR-SCAN CONFIDENCE: 0.87 | PAGE 1/1]
+TAX INVOICE - ORIGINAL FOR RECIPIENT
+Supplier: Cauvery Alloy Wheels (V029)
+GSTIN: 29MQTCD4973J3ZG  | Supplier State Code: 29
+Bill To: Vridhi Components Pvt Ltd, Pune (State Code: 27)
+Invoice No: VC-2627-0029  | Internal Ref: INV-029  | FY: 2026-27
+PO Number: PO-0029
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+Line  | Item  | Qty  | Unit Price (INR)  | Line Total
+1   |  Clutch Friction Plate 215mm   |  50   |  1235.37   |  61768.50
+2   |  Piston Compression Ring Kit   |  20   |  536.93   |  10738.60
+3   |  Camshaft Sprocket 36T   |  100   |  499.09   |  49909.00
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+Taxable Subtotal: INR 122416.10
+IGST (18%): INR 22034.90
+Grand Total: INR 144451.00

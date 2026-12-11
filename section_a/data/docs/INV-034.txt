@@ -1,0 +1,16 @@
+[OCR-SCAN CONFIDENCE: 0.87 | PAGE 1/1]
+*** कर बीजक / TAX INVOICE (SCANNED COPY) ***
+विक्रेता / Supplier: Nizamabad Foundry Works (ID: V034)
+जीएसटीआईएन / GSTIN: 36YBECE5658R8ZX    |   State Code: 36
+क्रेता / Buyer: Vridhi Components Pvt Ltd, Chakan MIDC, Pune - State Code: 27
+बीजक संख्या / Invoice No: VC-2627-0034    |   Invoice ID: INV-034    |   वित्तीय वर्ष / FY: 2026-27
+खरीद आदेश / PO Ref: PO-0034
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+Line  | Item Description / विवरण  | मात्रा Qty  | दर Rate (INR)  | Amount
+1   |  Camshaft Sprocket 36T   |  40   |  496.96   |  19878.40
+2   |  Hydraulic Master Cylinder Kit   |  100   |  646.66   |  64666.00
+3   |  Exhaust Manifold Gasket   |  40   |  119.61   |  4784.40
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+कर योग्य राशि / Taxable Subtotal: INR 89328.80
+आईजीएसटी / IGST @ 18% : Rs. 16079.18
+कुल देय राशि / Grand Total: INR 105407.98

@@ -1,0 +1,17 @@
+[OCR-SCAN CONFIDENCE: 0.87 | PAGE 1/1]
+TAX INVOICE - ORIGINAL FOR RECIPIENT
+Supplier: Deccan Castings & Alloys (V003)
+GSTIN: 27XADCT1411L4ZQ  | Supplier State Code: 27
+Bill To: Vridhi Components Pvt Ltd, Pune (State Code: 27)
+Invoice No: VC-2627-0043  | Internal Ref: INV-043  | FY: 2026-27
+PO Number: PO-0043
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+Line  | Item  | Qty  | Unit Price (INR)  | Line Total
+1   |  Camshaft Sprocket 36T   |  20   |  526.98   |  10539.60
+2   |  Hydraulic Master Cylinder Kit   |  50   |  644.23   |  32211.50
+3   |  M12 Flange Bolt Grade 10.9   |  50   |  46.22   |  2311.00
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+Taxable Subtotal: INR 45062.10
+CGST (9%): INR 4055.59
+SGST (9%): INR 4055.59
+Grand Total: INR 53173.28

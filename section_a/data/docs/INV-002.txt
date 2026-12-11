@@ -1,0 +1,17 @@
+[OCR-SCAN CONFIDENCE: 0.87 | PAGE 1/1]
+TAX INVOICE - ORIGINAL FOR RECIPIENT
+Supplier: Sahyadri Precision Gears Ltd (V002)
+GSTIN: 27QTWCN1274Z3ZD  | Supplier State Code: 27
+Bill To: Vridhi Components Pvt Ltd, Pune (State Code: 27)
+Invoice No: VC-2627-0002  | Internal Ref: INV-002  | FY: 2026-27
+PO Number: PO-0002
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+Line  | Item  | Qty  | Unit Price (INR)  | Line Total
+1   |  Camshaft Sprocket 36T   |  100   |  557.22   |  55722.00
+2   |  Exhaust Manifold Gasket   |  20   |  119.92   |  2398.40
+3   |  Crankshaft Oil Seal 42x60x8   |  40   |  185.10   |  7404.00
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+Taxable Subtotal: INR 65524.40
+CGST (9%): INR 5897.19
+SGST (9%): INR 5897.19
+Grand Total: INR 77318.79

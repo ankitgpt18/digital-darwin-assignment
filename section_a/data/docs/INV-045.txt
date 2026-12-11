@@ -1,0 +1,15 @@
+TAX INVOICE - ORIGINAL FOR RECIPIENT
+Supplier: Narmada Rubber Seals Co (V005)
+GSTIN: 24MQTCD1685J6ZS | Supplier State Code: 24
+Bill To: Vridhi Components Pvt Ltd, Pune (State Code: 27)
+Invoice No: VC-2627-0045 | Internal Ref: INV-045 | FY: 2026-27
+PO Number: PO-0045
+------------------------------------------------------------
+Line | Item | Qty | Unit Price (INR) | Line Total
+1 | Camshaft Sprocket 36T | 100 | 495.87 | 49587.00
+2 | Suspension Lower Control Bush | 50 | 267.19 | 13359.50
+3 | Clutch Friction Plate 215mm | 40 | 1231.29 | 49251.60
+------------------------------------------------------------
+Taxable Subtotal: INR 112198.10
+IGST (18%): INR 20195.66
+Grand Total: INR 132393.76

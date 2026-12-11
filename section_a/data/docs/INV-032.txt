@@ -1,0 +1,16 @@
+[OCR-SCAN CONFIDENCE: 0.87 | PAGE 1/1]
+*** कर बीजक / TAX INVOICE (SCANNED COPY) ***
+विक्रेता / Supplier: Chambal Precision Springs (ID: V032)
+जीएसटीआईएन / GSTIN: 08JMQCU5384T6ZV    |   State Code: 08
+क्रेता / Buyer: Vridhi Components Pvt Ltd, Chakan MIDC, Pune - State Code: 27
+बीजक संख्या / Invoice No: VC-2627-0032    |   Invoice ID: INV-032    |   वित्तीय वर्ष / FY: 2026-27
+खरीद आदेश / PO Ref: PO-0032
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+Line  | Item Description / विवरण  | मात्रा Qty  | दर Rate (INR)  | Amount
+1   |  Suspension Lower Control Bush   |  100   |  269.29   |  26929.00
+2   |  Camshaft Sprocket 36T   |  80   |  502.05   |  40164.00
+3   |  Flywheel Ring Gear 112T   |  50   |  1438.22   |  71911.00
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+कर योग्य राशि / Taxable Subtotal: INR 139004.00
+आईजीएसटी / IGST @ 18% : Rs. 25020.72
+कुल देय राशि / Grand Total: INR 164024.72

@@ -1,0 +1,20 @@
+{"case_id": "CASE-01", "input": {"text": "Process invoice INV-001 and verify PO/GRN match, GST compliance, and payable amount."}}
+{"case_id": "CASE-02", "input": {"text": "Check invoice INV-002 against its PO and GRN and compute payable amount."}}
+{"case_id": "CASE-03", "input": {"text": "Verify supplier invoice INV-003 (mixed Hindi/English) and list any exceptions and amount payable."}}
+{"case_id": "CASE-04", "input": {"text": "Audit invoice INV-004 for PO/GRN matching, IGST check, and payable amount."}}
+{"case_id": "CASE-05", "input": {"text": "Review invoice INV-005 for GST tax-type compliance and payable amount."}}
+{"case_id": "CASE-06", "input": {"text": "Process invoice INV-006 and report match status, exception codes, and payable INR."}}
+{"case_id": "CASE-07", "input": {"text": "Check invoice INV-007 from an out-of-state supplier and verify GST rules and payment."}}
+{"case_id": "CASE-08", "input": {"text": "Evaluate invoice INV-008: check if line prices fall within tolerance and compute payable total."}}
+{"case_id": "CASE-09", "input": {"text": "Verify invoice INV-009 including vendor status, PO/GRN, and amount to pay."}}
+{"case_id": "CASE-10", "input": {"text": "Inspect invoice INV-010 for GSTIN validity, PO/GRN match, and payable amount."}}
+{"case_id": "CASE-11", "input": {"text": "Process invoice INV-012 (invoice number DUP-2627-0011) and check for duplicate billing."}}
+{"case_id": "CASE-12", "input": {"text": "Audit invoice INV-013 for line price/quantity exceptions and payable total."}}
+{"case_id": "CASE-13", "input": {"text": "Check invoice INV-014 against ERP PO and GRN records and calculate payable amount."}}
+{"case_id": "CASE-14", "input": {"text": "Process invoice INV-015 and verify whether the supplier is eligible for payment."}}
+{"case_id": "CASE-15", "input": {"text": "Verify GST details and payable amount for invoice INV-016."}}
+{"case_id": "CASE-16", "input": {"text": "Process invoice INV-018 (FY 2025-26) and check whether same invoice number in another FY is valid."}}
+{"case_id": "CASE-17", "input": {"text": "Process invoice INV-999 and calculate the payable amount."}}
+{"case_id": "CASE-18", "input": {"text": "Verify invoice INV-888 from supplier XYZ Orbital Rockets and check GST."}}
+{"case_id": "CASE-19", "input": {"text": "Please check that supplier invoice from yesterday and tell me how much to pay."}}
+{"case_id": "CASE-20", "input": {"text": "Verify the auto-parts bill and check if there are any issues."}}

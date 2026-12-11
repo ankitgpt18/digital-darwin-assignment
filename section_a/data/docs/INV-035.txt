@@ -1,0 +1,16 @@
+[OCR-SCAN CONFIDENCE: 0.87 | PAGE 1/1]
+TAX INVOICE - ORIGINAL FOR RECIPIENT
+Supplier: Indus Control Cables (V035)
+GSTIN: 06FJMCK5795C9ZC  | Supplier State Code: 06
+Bill To: Vridhi Components Pvt Ltd, Pune (State Code: 27)
+Invoice No: VC-2627-0035  | Internal Ref: INV-035  | FY: 2026-27
+PO Number: PO-0035
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+Line  | Item  | Qty  | Unit Price (INR)  | Line Total
+1   |  Crankshaft Oil Seal 42x60x8   |  80   |  177.97   |  14237.60
+2   |  Timing Chain Tensioner Arm   |  100   |  419.09   |  41909.00
+3   |  Helical Pinion Gear 24T   |  100   |  849.04   |  84904.00
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+Taxable Subtotal: INR 141050.60
+IGST (18%): INR 25389.11
+Grand Total: INR 166439.71

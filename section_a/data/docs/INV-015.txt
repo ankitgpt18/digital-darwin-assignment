@@ -1,0 +1,16 @@
+[OCR-SCAN CONFIDENCE: 0.87 | PAGE 1/1]
+TAX INVOICE - ORIGINAL FOR RECIPIENT
+Supplier: Tungabhadra Springs Pvt Ltd (V015)
+GSTIN: 29KNRCF3055Y7Z3  | Supplier State Code: 29
+Bill To: Vridhi Components Pvt Ltd, Pune (State Code: 27)
+Invoice No: VC-2627-0015  | Internal Ref: INV-015  | FY: 2026-27
+PO Number: PO-0015
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+Line  | Item  | Qty  | Unit Price (INR)  | Line Total
+1   |  Piston Compression Ring Kit   |  80   |  533.61   |  42688.80
+2   |  Valve Tappet Guide Bush   |  80   |  95.28   |  7622.40
+3   |  Crankshaft Oil Seal 42x60x8   |  100   |  191.67   |  19167.00
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+Taxable Subtotal: INR 69478.20
+IGST (18%): INR 12506.08
+Grand Total: INR 81984.28

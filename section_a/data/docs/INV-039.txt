@@ -1,0 +1,16 @@
+TAX INVOICE - ORIGINAL FOR RECIPIENT
+Supplier: Pimpri Surface Coatings (V039)
+GSTIN: 27KNRCF6343Y4Z5 | Supplier State Code: 27
+Bill To: Vridhi Components Pvt Ltd, Pune (State Code: 27)
+Invoice No: VC-2627-0039 | Internal Ref: INV-039 | FY: 2026-27
+PO Number: PO-0039
+------------------------------------------------------------
+Line | Item | Qty | Unit Price (INR) | Line Total
+1 | Exhaust Manifold Gasket | 50 | 129.76 | 6488.00
+2 | Deep Groove Ball Bearing 6205 | 40 | 305.96 | 12238.40
+3 | Clutch Friction Plate 215mm | 40 | 1232.33 | 49293.20
+------------------------------------------------------------
+Taxable Subtotal: INR 68019.60
+CGST (9%): INR 6121.77
+SGST (9%): INR 6121.77
+Grand Total: INR 80263.13

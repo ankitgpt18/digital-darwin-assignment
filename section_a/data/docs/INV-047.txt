@@ -1,0 +1,15 @@
+[OCR-SCAN CONFIDENCE: 0.87 | PAGE 1/1]
+TAX INVOICE - ORIGINAL FOR RECIPIENT
+Supplier: Chola Brake Systems Pvt Ltd (V007)
+GSTIN: 33BEHCP1959G8ZX  | Supplier State Code: 33
+Bill To: Vridhi Components Pvt Ltd, Pune (State Code: 27)
+Invoice No: VC-2627-0047  | Internal Ref: INV-047  | FY: 2026-27
+PO Number: PO-0047
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+Line  | Item  | Qty  | Unit Price (INR)  | Line Total
+1   |  Front Disc Brake Pad Set   |  100   |  789.19   |  78919.00
+2   |  Flywheel Ring Gear 112T   |  80   |  1550.13   |  124010.40
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+Taxable Subtotal: INR 202929.40
+IGST (18%): INR 36527.29
+Grand Total: INR 239456.69

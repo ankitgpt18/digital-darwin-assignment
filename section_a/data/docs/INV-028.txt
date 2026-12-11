@@ -1,0 +1,17 @@
+[OCR-SCAN CONFIDENCE: 0.87 | PAGE 1/1]
+*** कर बीजक / TAX INVOICE (SCANNED COPY) ***
+विक्रेता / Supplier: Bhimashankar Axle Components (ID: V028)
+जीएसटीआईएन / GSTIN: 27EHLCY4836X2ZD    |   State Code: 27
+क्रेता / Buyer: Vridhi Components Pvt Ltd, Chakan MIDC, Pune - State Code: 27
+बीजक संख्या / Invoice No: VC-2627-0028    |   Invoice ID: INV-028    |   वित्तीय वर्ष / FY: 2026-27
+खरीद आदेश / PO Ref: PO-0028
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+Line  | Item Description / विवरण  | मात्रा Qty  | दर Rate (INR)  | Amount
+1   |  Crankshaft Oil Seal 42x60x8   |  150   |  182.03   |  27304.50
+2   |  M12 Flange Bolt Grade 10.9   |  20   |  43.87   |  877.40
+3   |  Piston Compression Ring Kit   |  40   |  541.96   |  21678.40
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+कर योग्य राशि / Taxable Subtotal: INR 49860.30
+सीजीएसटी / CGST @ 9% : Rs. 4487.43
+एसजीएसटी / SGST @ 9% : Rs. 4487.43
+कुल देय राशि / Grand Total: INR 58835.15

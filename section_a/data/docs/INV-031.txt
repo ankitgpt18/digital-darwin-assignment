@@ -1,0 +1,17 @@
+[OCR-SCAN CONFIDENCE: 0.87 | PAGE 1/1]
+TAX INVOICE - ORIGINAL FOR RECIPIENT
+Supplier: Wardha Auto Pressings (V031)
+GSTIN: 27BEHCP5247G5ZW  | Supplier State Code: 27
+Bill To: Vridhi Components Pvt Ltd, Pune (State Code: 27)
+Invoice No: VC-2627-0031  | Internal Ref: INV-031  | FY: 2026-27
+PO Number: PO-0031
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+Line  | Item  | Qty  | Unit Price (INR)  | Line Total
+1   |  Hydraulic Master Cylinder Kit   |  40   |  666.83   |  26673.20
+2   |  Piston Compression Ring Kit   |  80   |  527.32   |  42185.60
+3   |  M12 Flange Bolt Grade 10.9   |  80   |  44.03   |  3522.40
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+Taxable Subtotal: INR 72381.20
+CGST (9%): INR 6514.31
+SGST (9%): INR 6514.31
+Grand Total: INR 85409.82

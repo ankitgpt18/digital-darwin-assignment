@@ -1,0 +1,17 @@
+[OCR-SCAN CONFIDENCE: 0.87 | PAGE 1/1]
+*** कर बीजक / TAX INVOICE (SCANNED COPY) ***
+विक्रेता / Supplier: Mula-Mutha CNC Turnings (ID: V014)
+जीएसटीआईएन / GSTIN: 27CFJCA2918M6ZW    |   State Code: 27
+क्रेता / Buyer: Vridhi Components Pvt Ltd, Chakan MIDC, Pune - State Code: 27
+बीजक संख्या / Invoice No: VC-2627-0014    |   Invoice ID: INV-014    |   वित्तीय वर्ष / FY: 2026-27
+खरीद आदेश / PO Ref: PO-0014
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+Line  | Item Description / विवरण  | मात्रा Qty  | दर Rate (INR)  | Amount
+1   |  Clutch Friction Plate 215mm   |  20   |  1271.72   |  25434.40
+2   |  Exhaust Manifold Gasket   |  20   |  120.66   |  2413.20
+3   |  Rear Axle Hub Spindle   |  40   |  1667.32   |  66692.80
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+कर योग्य राशि / Taxable Subtotal: INR 94540.40
+सीजीएसटी / CGST @ 9% : Rs. 8508.64
+एसजीएसटी / SGST @ 9% : Rs. 8508.64
+कुल देय राशि / Grand Total: INR 111557.67

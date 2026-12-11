@@ -1,0 +1,16 @@
+*** कर बीजक / TAX INVOICE (SCANNED COPY) ***
+विक्रेता / Supplier: Sahyadri Precision Gears Ltd (ID: V002)
+जीएसटीआईएन / GSTIN: 27QTWCN1274Z3ZD   |   State Code: 27
+क्रेता / Buyer: Vridhi Components Pvt Ltd, Chakan MIDC, Pune - State Code: 27
+बीजक संख्या / Invoice No: VC-2627-0042   |   Invoice ID: INV-042   |   वित्तीय वर्ष / FY: 2026-27
+खरीद आदेश / PO Ref: PO-0042
+------------------------------------------------------------
+Line | Item Description / विवरण | मात्रा Qty | दर Rate (INR) | Amount
+1 | Valve Tappet Guide Bush | 50 | 92.18 | 4609.00
+2 | Helical Pinion Gear 24T | 150 | 921.41 | 138211.50
+3 | Suspension Lower Control Bush | 100 | 264.70 | 26470.00
+------------------------------------------------------------
+कर योग्य राशि / Taxable Subtotal: INR 169290.50
+सीजीएसटी / CGST @ 9% : Rs. 15236.15
+एसजीएसटी / SGST @ 9% : Rs. 15236.15
+कुल देय राशि / Grand Total: INR 199762.79

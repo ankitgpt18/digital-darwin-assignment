@@ -1,0 +1,16 @@
+*** कर बीजक / TAX INVOICE (SCANNED COPY) ***
+विक्रेता / Supplier: Chola Brake Systems Pvt Ltd (ID: V007)
+जीएसटीआईएन / GSTIN: 33BEHCP1959G8ZX   |   State Code: 33
+क्रेता / Buyer: Vridhi Components Pvt Ltd, Chakan MIDC, Pune - State Code: 27
+बीजक संख्या / Invoice No: VC-2627-0007   |   Invoice ID: INV-007   |   वित्तीय वर्ष / FY: 2026-27
+खरीद आदेश / PO Ref: PO-0007
+------------------------------------------------------------
+Line | Item Description / विवरण | मात्रा Qty | दर Rate (INR) | Amount
+1 | Suspension Lower Control Bush | 150 | 257.79 | 38668.50
+2 | Crankshaft Oil Seal 42x60x8 | 50 | 193.98 | 9699.00
+3 | M12 Flange Bolt Grade 10.9 | 40 | 46.65 | 1866.00
+------------------------------------------------------------
+कर योग्य राशि / Taxable Subtotal: INR 50233.50
+सीजीएसटी / CGST @ 9% : Rs. 4521.02
+एसजीएसटी / SGST @ 9% : Rs. 4521.02
+कुल देय राशि / Grand Total: INR 59275.53

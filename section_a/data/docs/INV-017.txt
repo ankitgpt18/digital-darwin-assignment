@@ -1,0 +1,16 @@
+[OCR-SCAN CONFIDENCE: 0.87 | PAGE 1/1]
+*** कर बीजक / TAX INVOICE (SCANNED COPY) ***
+विक्रेता / Supplier: Hooghly Auto Electricals (ID: V017)
+जीएसटीआईएन / GSTIN: 19ZCFCR3329W9ZD    |   State Code: 19
+क्रेता / Buyer: Vridhi Components Pvt Ltd, Chakan MIDC, Pune - State Code: 27
+बीजक संख्या / Invoice No: VC-2627-0017    |   Invoice ID: INV-017    |   वित्तीय वर्ष / FY: 2026-27
+खरीद आदेश / PO Ref: PO-0017
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+Line  | Item Description / विवरण  | मात्रा Qty  | दर Rate (INR)  | Amount
+1   |  Deep Groove Ball Bearing 6205   |  80   |  294.60   |  23568.00
+2   |  Piston Compression Ring Kit   |  150   |  560.30   |  84045.00
+3   |  Clutch Friction Plate 215mm   |  50   |  1298.51   |  64925.50
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+कर योग्य राशि / Taxable Subtotal: INR 172538.50
+आईजीएसटी / IGST @ 18% : Rs. 31056.93
+कुल देय राशि / Grand Total: INR 203595.43

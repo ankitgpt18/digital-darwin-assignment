@@ -1,0 +1,15 @@
+*** कर बीजक / TAX INVOICE (SCANNED COPY) ***
+विक्रेता / Supplier: Tapi Industrial Gaskets (ID: V016)
+जीएसटीआईएन / GSTIN: 2499999ABCD1Z5   |   State Code: 24
+क्रेता / Buyer: Vridhi Components Pvt Ltd, Chakan MIDC, Pune - State Code: 27
+बीजक संख्या / Invoice No: VC-2627-0016   |   Invoice ID: INV-016   |   वित्तीय वर्ष / FY: 2026-27
+खरीद आदेश / PO Ref: PO-0016
+------------------------------------------------------------
+Line | Item Description / विवरण | मात्रा Qty | दर Rate (INR) | Amount
+1 | M12 Flange Bolt Grade 10.9 | 20 | 45.82 | 916.40
+2 | Timing Chain Tensioner Arm | 100 | 440.79 | 44079.00
+3 | Suspension Lower Control Bush | 150 | 260.76 | 39114.00
+------------------------------------------------------------
+कर योग्य राशि / Taxable Subtotal: INR 84109.40
+आईजीएसटी / IGST @ 18% : Rs. 15139.69
+कुल देय राशि / Grand Total: INR 99249.09

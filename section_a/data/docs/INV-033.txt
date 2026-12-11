@@ -1,0 +1,15 @@
+TAX INVOICE - ORIGINAL FOR RECIPIENT
+Supplier: Periyar Elastomers (V033)
+GSTIN: 32RUXCZ5521E7ZB | Supplier State Code: 32
+Bill To: Vridhi Components Pvt Ltd, Pune (State Code: 27)
+Invoice No: VC-2627-0033 | Internal Ref: INV-033 | FY: 2026-27
+PO Number: PO-0033
+------------------------------------------------------------
+Line | Item | Qty | Unit Price (INR) | Line Total
+1 | M12 Flange Bolt Grade 10.9 | 100 | 43.02 | 4302.00
+2 | Valve Tappet Guide Bush | 50 | 90.79 | 4539.50
+3 | Suspension Lower Control Bush | 100 | 264.38 | 26438.00
+------------------------------------------------------------
+Taxable Subtotal: INR 35279.50
+IGST (18%): INR 6350.31
+Grand Total: INR 41629.81

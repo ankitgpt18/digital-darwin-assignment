@@ -1,0 +1,16 @@
+[OCR-SCAN CONFIDENCE: 0.87 | PAGE 1/1]
+*** कर बीजक / TAX INVOICE (SCANNED COPY) ***
+विक्रेता / Supplier: Sabarmati Sintered Metals (ID: V019)
+जीएसटीआईएन / GSTIN: 24PSVCB3603U2ZH    |   State Code: 24
+क्रेता / Buyer: Vridhi Components Pvt Ltd, Chakan MIDC, Pune - State Code: 27
+बीजक संख्या / Invoice No: VC-2627-0019    |   Invoice ID: INV-019    |   वित्तीय वर्ष / FY: 2026-27
+खरीद आदेश / PO Ref: PO-0019
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+Line  | Item Description / विवरण  | मात्रा Qty  | दर Rate (INR)  | Amount
+1   |  Clutch Friction Plate 215mm   |  40   |  1170.19   |  46807.60
+2   |  Front Disc Brake Pad Set   |  100   |  791.81   |  79181.00
+3   |  Flywheel Ring Gear 112T   |  100   |  1453.98   |  145398.00
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+कर योग्य राशि / Taxable Subtotal: INR 271386.60
+आईजीएसटी / IGST @ 18% : Rs. 48849.59
+कुल देय राशि / Grand Total: INR 320236.19

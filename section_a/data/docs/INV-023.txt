@@ -1,0 +1,16 @@
+[OCR-SCAN CONFIDENCE: 0.87 | PAGE 1/1]
+TAX INVOICE - ORIGINAL FOR RECIPIENT
+Supplier: Vaigai Precision Tools (V023)
+GSTIN: 33TWZCX4151Q6ZF  | Supplier State Code: 33
+Bill To: Vridhi Components Pvt Ltd, Pune (State Code: 27)
+Invoice No: VC-2627-0023  | Internal Ref: INV-023  | FY: 2026-27
+PO Number: PO-0023
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+Line  | Item  | Qty  | Unit Price (INR)  | Line Total
+1   |  Deep Groove Ball Bearing 6205   |  150   |  306.08   |  45912.00
+2   |  Piston Compression Ring Kit   |  100   |  537.38   |  53738.00
+3   |  Timing Chain Tensioner Arm   |  40   |  418.16   |  16726.40
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+Taxable Subtotal: INR 116376.40
+IGST (18%): INR 20947.75
+Grand Total: INR 137324.15

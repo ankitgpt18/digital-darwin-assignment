@@ -1,0 +1,14 @@
+*** कर बीजक / TAX INVOICE (SCANNED COPY) ***
+विक्रेता / Supplier: Aravalli Shafts & Axles (ID: V008)
+जीएसटीआईएन / GSTIN: 06JMQCU2096T9Z1   |   State Code: 06
+क्रेता / Buyer: Vridhi Components Pvt Ltd, Chakan MIDC, Pune - State Code: 27
+बीजक संख्या / Invoice No: VC-2627-0048   |   Invoice ID: INV-048   |   वित्तीय वर्ष / FY: 2026-27
+खरीद आदेश / PO Ref: PO-0048
+------------------------------------------------------------
+Line | Item Description / विवरण | मात्रा Qty | दर Rate (INR) | Amount
+1 | Camshaft Sprocket 36T | 40 | 544.76 | 21790.40
+2 | Helical Pinion Gear 24T | 40 | 923.95 | 36958.00
+------------------------------------------------------------
+कर योग्य राशि / Taxable Subtotal: INR 58748.40
+आईजीएसटी / IGST @ 18% : Rs. 10574.71
+कुल देय राशि / Grand Total: INR 69323.11

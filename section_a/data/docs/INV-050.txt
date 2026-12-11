@@ -1,0 +1,16 @@
+[OCR-SCAN CONFIDENCE: 0.87 | PAGE 1/1]
+*** कर बीजक / TAX INVOICE (SCANNED COPY) ***
+विक्रेता / Supplier: Indrayani Valve Tech (ID: V010)
+जीएसटीआईएन / GSTIN: 27AAACI1234F1A    |   State Code: 27
+क्रेता / Buyer: Vridhi Components Pvt Ltd, Chakan MIDC, Pune - State Code: 27
+बीजक संख्या / Invoice No: VC-2627-0050    |   Invoice ID: INV-050    |   वित्तीय वर्ष / FY: 2026-27
+खरीद आदेश / PO Ref: PO-0050
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+Line  | Item Description / विवरण  | मात्रा Qty  | दर Rate (INR)  | Amount
+1   |  Deep Groove Ball Bearing 6205   |  150   |  297.85   |  44677.50
+2   |  Clutch Friction Plate 215mm   |  20   |  1284.47   |  25689.40
+-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- --
+कर योग्य राशि / Taxable Subtotal: INR 70366.90
+सीजीएसटी / CGST @ 9% : Rs. 6333.02
+एसजीएसटी / SGST @ 9% : Rs. 6333.02
+कुल देय राशि / Grand Total: INR 83032.94

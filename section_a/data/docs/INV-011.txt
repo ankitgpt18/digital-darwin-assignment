@@ -1,0 +1,15 @@
+TAX INVOICE - ORIGINAL FOR RECIPIENT
+Supplier: Surya Piston & Rings (V011)
+GSTIN: 24FJMCK2507C3Z8 | Supplier State Code: 24
+Bill To: Vridhi Components Pvt Ltd, Pune (State Code: 27)
+Invoice No: DUP-2627-0011 | Internal Ref: INV-011 | FY: 2026-27
+PO Number: PO-0011
+------------------------------------------------------------
+Line | Item | Qty | Unit Price (INR) | Line Total
+1 | M12 Flange Bolt Grade 10.9 | 80 | 43.95 | 3516.00
+2 | Flywheel Ring Gear 112T | 40 | 1541.14 | 61645.60
+3 | Front Disc Brake Pad Set | 100 | 788.60 | 78860.00
+------------------------------------------------------------
+Taxable Subtotal: INR 144021.60
+IGST (18%): INR 25923.89
+Grand Total: INR 169945.49
